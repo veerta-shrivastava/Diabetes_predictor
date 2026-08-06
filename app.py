@@ -30,7 +30,7 @@ def predict():
             form=request.form
         )
 
-# def predict():
+# def predict():type .gitignore
 #     try:
 #         features = [float(x) for x in request.form.values()]
 #         prediction = model.predict([np.array(features)])
